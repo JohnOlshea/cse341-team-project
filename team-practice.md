@@ -9,4 +9,4 @@
 ## Review Checklist
 - Change is small and safe to merge.
 - PR has testing notes.
-- No names, phone numbers, or personal schedules added.
+- No names, phone numbers added
